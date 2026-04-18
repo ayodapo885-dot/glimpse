@@ -1,0 +1,597 @@
+.image{
+    width: 80px;
+}
+
+.img{
+    background-image: url(./assets/hotel.png);
+    height: 60vh;
+    width: 1100px;
+    margin-left: 100px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 30px;
+    margin-top: 100px;
+}
+
+.form{
+    height: 50px;
+    width: 350px;
+    margin-top: 100px;
+    border-radius: 5px;
+    margin-left: 120px;
+    font-size: 20px;
+}
+
+.room{
+    background-image: url(/src/assets/pool2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 50vh;
+    width: 50%;
+    margin-top: 20px;
+    margin-left: 10px;
+    position: relative;
+    border-radius: 30px;
+    /* background-color: #f6ebeb; */
+}
+.nav:hover{
+    font-size: 25px;
+}
+
+.nav:active{
+   font-size: 20px;
+   color: #0a3ea6;
+   transform: scale(0.98);
+}
+
+@keyframes shine{
+    50% {color: #1C2C4C;}
+}
+
+.animate{
+    
+    background: linear-gradient(to right, red, yellow, green,blue);
+    background-clip: text;
+    color: transparent;
+    animation: shine 5s infinite;
+}
+@keyframes worth{
+    50% {color: #ffffff}
+}
+
+@keyframes worths{
+    50% {color: #1C2C4C}
+}
+.wo{
+    color: #1C2C4C;
+    animation: worth 3s normal;
+    transition: 0.3s ease-in-out;
+}
+
+.today{
+    color: #1C2C4C;
+    animation: worth 4.5s normal;
+    transition: 0.3s ease-in-out;
+}
+.agos{
+    color: #1C2C4C;
+    animation: worth 4s normal;
+    transition: 0.3s ease-in-out;
+}
+
+
+.con{
+    color: #ffffff;
+    animation: worths 2.5s normal;
+    transition: 0.3s ease-in-out;
+}
+.tac{
+    color: #ffffff;
+    animation: worths 3s normal;
+    transition: 0.3s ease-in-out;
+}
+
+.a{
+    color: #1C2C4C;
+    animation: worth 2s normal;
+    transition: 0.3s ease-in-out;
+}
+
+
+.p{
+    color: #1C2C4C;
+    animation: worth 2.5s normal;
+    transition: 0.3s ease-in-out;
+}
+
+
+.see{
+    color: #1C2C4C;
+    animation: worth 3.5s normal;
+    transition: 0.3s ease-in-out;
+}
+
+.text{
+    position: absolute;
+    top: 250px;
+    color: white;
+}
+a.nav-link.active{
+    background-color: #0a3ea6 !important;
+}
+.spa{
+     background-image: url(/src/assets/spa2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 50vh;
+    width: 50%;
+    margin-top: 20px;
+    margin-left: 10px;
+    position: relative;
+    border-radius: 30px;
+}
+
+.gym{
+     background-image: url(/src/assets/gym2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 50vh;
+    width: 50%;
+    margin-top: 20px;
+    margin-left: 10px;
+    position: relative;
+    border-radius: 30px;
+}
+
+.cad{
+   background-color: rgba(0, 0, 0, 0.326);
+    height: 50vh;
+    border-radius: 30px;   
+}
+
+.grad{
+    background-color: #1C2C4C;
+    max-height: 15vh;
+    /* color: #404093cb; */
+}
+
+.imag{
+   height: 20vh;
+    width: 100%;
+    margin-top: 60px;
+    background-color: #1C2C4C;    
+    color: white;
+    position: relative;
+    padding-top: 3%;
+}
+/* .ca{
+    background-color: rgba(0, 0, 0, 0.326);
+    height: 15vh;
+} */
+
+
+/* .list{ */
+    /* gap: 100px; */
+    /* justify-content: space-evenly; */
+/* } */
+
+.foote{
+    background: radial-gradient(#030359b4,#1C2C4C);
+    color: white;
+}
+.eko{
+    background-image: url(./assets/eko.jpeg);
+     background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 50vh;
+    width: 40%;
+    margin-top: 20px;
+    margin-left: 100px;
+    position: relative;
+    border-radius: 30px;
+}
+.lagos{
+ background-image: url(./assets/lagos.jpg);
+     background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 50vh;
+    width: 40%;
+    margin-top: 20px;
+    margin-left: 10px;
+    position: relative;
+    border-radius: 30px;   
+}
+
+.slider-container{
+    background: radial-gradient(whitesmoke, #d7d7d7);
+}
+
+.service{
+    background-image: url(./assets/hotel.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+    margin-top: 15px;
+    position: relative;
+}
+.text1{
+    position: absolute;
+    left: 300px;
+    top: 100px;
+    text-align: center;
+    color: white;
+}
+.text2{
+    position: absolute;
+    left: 480px;
+    top: 100px;
+    color: white;
+}
+.text3{
+     position: absolute;
+    left: 430px;
+    top: 100px;
+    color: white;
+}
+
+.background{
+    background: radial-gradient(whitesmoke, #d7d7d7);
+    padding-bottom: 10px;
+}
+
+.slide1{
+     background-image: url(./assets/pool3.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+    margin-top: 15px;
+    position: relative;
+}
+.slide2{
+     background-image: url(./assets/room5.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+    margin-top: 15px;
+    position: relative;
+}
+.slide3{
+    background-image: url(./assets/lobby2.jpg);     
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+    margin-top: 15px;
+    position: relative;
+}
+
+.contact{
+    background-image: url(./assets/contac.jpg);
+    height: 150vh;
+     background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    margin-top: 5%;
+    
+    position: relative;
+}
+.contact-flex{
+    display: flex;
+    justify-content: space-evenly;
+}
+.conac{
+    background-color: rgba(0, 0, 0, 0.632);
+    height: 150vh;
+    padding-top: 5%;
+    color: white;
+    padding-left: 2%;
+}
+.tex{
+    /* margin-top: 1%; */
+    font-size: 1.1rem;
+  color: #d6d8de;
+  line-height: 1.8;
+  margin: 0;
+}
+.te{
+    font-weight: 400;
+}
+.texts{
+    width: 50%;
+}
+.texts h4 {
+   
+    margin-bottom: 2vh;
+}
+.texts h5 {
+    margin-block:2vh ;
+   
+}
+.forms{
+    /* margin-top: 3%; */
+    /* margin-left: 15%; */
+    height: 95vh;
+    width: 30%;
+    padding: 5%;
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.224);
+    border-radius: 16px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+.input{
+    width: 90%;
+    height: 7%;
+    border-radius: 0.4rem;
+    border: none;
+    /* padding: 2%; */
+}
+.button{
+    width: 60%;
+    border: none;
+    border-radius: 0.4rem;
+    background-color: #1C2C4C;
+    margin-left: 20%;
+    height: 6vh;
+    color: white;
+}
+
+.texts{
+    margin-top: 10%;
+}
+.slider{
+    width:'90%';
+    height: 40vh;
+}
+.sliders{
+     width:'90%';
+    height: 40vh;
+    margin-left: 6%;
+}
+.welcome-card{
+display: flex;
+align-items: center;
+justify-content: space-evenly;
+background-color: #030359b4;
+width: max-content;
+border-radius: 1rem;
+margin-left: 10px;
+gap: 50px;
+padding-left: 15px;
+}
+
+.wel-text{
+    margin-left: 5px;
+    color: white;
+}
+.wel-bt{
+    margin-left: 5px;
+    font-size:13px; 
+    color: white;
+}
+.lag{
+    display: flex;
+    gap: 42%;
+    margin-left: 10%;
+}
+.wel-img{
+    width: 60%;
+     height: 31vh;
+      border-top-right-radius: 1rem;
+      border-bottom-right-radius: 1rem;
+       object-fit: cover
+}
+.wel-imgs{
+    width: 60%;
+     height: 31vh;
+      border-top-right-radius: 1rem;
+      border-bottom-right-radius: 1rem;
+       object-fit: cover
+}
+
+.abt-img{
+    width: 60%;
+    height: 50vh;
+    border-radius: 1rem;
+}
+.abt-t{
+    font-weight: 400;
+    margin-left: 10px;
+     line-height: 1.7;
+      width: 60%;
+}
+.abt-v{
+    margin-top: 20px;
+    margin-left: 20%;
+    gap:'35px';
+    /* display: flex; */
+    align-items: center;
+    justify-content: space-around;
+     background-color: #030359b4;
+     width: 40%;
+     border-radius: 1rem;
+     margin-left: 10px;
+     gap: 50px;
+     padding-left: 15px;
+     padding: 1%;
+}
+.footers{
+    padding-top: 20px;
+}
+.copyright{
+    text-align: center;
+    margin-bottom: 0px;
+}
+.navbar-toggler.collapsed{
+      background-color: #ffffff !important;
+}
+
+
+@media ( max-width: 500px ) {
+    .slider{
+        width: 90%;
+        height: 20vh;
+        border-radius: 0.5%;
+    }
+    .sliders{
+        width: 90%;
+        height: 20vh;
+         border-radius: 0.5%;
+    }
+    .welcome-card{
+       width: 900px;
+       height: 80vh;
+       flex-direction: column-reverse;
+       padding: 0%;
+       word-wrap: break-word;
+       overflow-wrap: break-word;
+       word-break: break-word;
+
+    }
+    .wel-text{
+        font-size: small;
+    }
+    .wel-bt{
+        font-size: small;
+    }
+    .wel-imgs{
+        width: 100%;
+        min-height: 46%;
+        margin-right: 0.5%;
+        border-top-left-radius: 1rem;
+        border-top-right-radius: 1rem;
+        border-bottom-right-radius: 0%;
+        object-fit: cover;   
+    }
+    .wel-img{
+        width: 100%;
+        min-height: 46%;
+        margin-right: 1%;
+        /* margin-right: 8%; */
+        border-top-left-radius: 1rem;
+        border-top-right-radius: 1rem;
+        border-bottom-right-radius: 0%;
+        object-fit: cover;
+    }
+    .room{
+        width: 90%;
+        height: 60vh;
+         margin-left: 5%;
+    }
+    .cad{
+        width: 100%;
+        height: 60vh;   
+    }
+    .spa{
+        width: 90%;
+        height: 60vh;
+         margin-left: 5%;
+          margin-left: 5%;
+    }
+    .gym{
+        width: 90%;
+        align-items: center;
+        height: 60vh;
+         margin-left: 5%;
+    }
+    .text{
+        padding-left:'8px'
+    }
+    .eko{
+        width: 80%;
+        margin-left: 5%;
+    }
+    .lagos{
+        width: 80%;
+        margin-left: 5%;
+    }
+    .lag{
+        gap: 200%;
+        flex-direction: column-reverse;
+    }
+    .grad{
+        max-height: 40%;
+    }
+    .explore{
+       flex-direction: column-reverse; 
+    }
+    .hotels{
+        flex-direction: column-reverse;
+    }
+    .text1{
+        text-align: center;
+        font-size: 100%;
+        left: 20%; 
+
+    }
+    .text2{
+        text-align: center;
+        font-size: 100%;
+        left: 35%; 
+    }
+    .text3{
+        text-align: center;
+        font-size: 100%;
+        left: 20%; 
+    }
+    .abt-it{
+        flex-direction: column-reverse;
+    }
+    .abt-img{
+        width: 100%;
+    }
+    .abt-t{
+        font-size: smaller;
+        width: 90%;
+    }
+    .abt-v{
+        width: 80%;
+    }
+    .abt-vt{
+        flex-direction: column-reverse;
+    }
+    .contact{
+        height: 200vh;
+    }
+    .conac{
+        height: 200vh;
+    }
+    .contact-flex{
+        flex-direction: column-reverse;
+        font-size: small;
+        align-items: center;
+        justify-content: center;
+    }
+    .forms{
+        width: 70%;
+        /* margin-left: 15%; */
+    }
+    .texts{
+        width: 80%;
+    }
+    .footers{
+        flex-direction: column-reverse;
+        font-size: smaller;
+    }
+    .copyright{
+        font-size: smaller;
+        text-align: center;
+    }
+    .cards{
+        margin-top: 10%;
+    }
+}
